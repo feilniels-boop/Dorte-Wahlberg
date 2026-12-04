@@ -83,6 +83,20 @@
         gap: 0.75rem;
         align-items: center;
       }
+      .koncentrat-cta-top {
+        margin: 0 0 1.75rem;
+      }
+      .koncentrat-cta-top .koncentrat-earlybird {
+        margin-top: 0;
+      }
+      #tilmelding {
+        scroll-margin-top: 6rem;
+      }
+      .koncentrat-cta-hint {
+        margin-top: 0.9rem;
+        font-size: 0.9rem;
+        color: var(--color-ink-muted);
+      }
       .koncentrat-earlybird {
         display: inline-block;
         margin-top: 0.25rem;
@@ -122,6 +136,11 @@
               decoding="async"
             />
           </figure>
+
+          <div class="koncentrat-cta koncentrat-cta-top">
+            <a class="btn btn-primary" href="#tilmelding">Tilmeld dig</a>
+            <span class="koncentrat-earlybird">Early bird 1.000 kr. før 20. december</span>
+          </div>
 
           <article class="activity-card" id="koncentrat">
             <h2 class="activity-title">Et online forløb – en kreativ genstart</h2>
@@ -234,7 +253,7 @@
               </li>
             </ul>
 
-            <h3 class="activity-sub">Tilmelding</h3>
+            <h3 class="activity-sub" id="tilmelding">Tilmelding</h3>
             <p>
               Tilmelding sker ved at skrive til
               <a href="mailto:info@dortewahlberg.dk">info@dortewahlberg.dk</a>. Du får svar med
@@ -255,6 +274,10 @@
               </a>
               <a class="btn btn-secondary" href="kontakt.html">Har du et spørgsmål?</a>
             </div>
+            <p class="koncentrat-cta-hint">
+              Sker der ikke noget, når du klikker? Så skriv direkte til
+              <a href="mailto:info@dortewahlberg.dk">info@dortewahlberg.dk</a> fra din egen mail.
+            </p>
           </article>
         </div>
       </section>
