@@ -188,8 +188,11 @@
               </a>
             </div>
             <p class="koncentrat-cta-hint">
-              Sker der ikke noget, når du klikker? Så skriv direkte til
-              <a href="mailto:info@dortewahlberg.dk">info@dortewahlberg.dk</a> fra din egen mail.
+              Eller skriv til <a href="mailto:info@dortewahlberg.dk">info@dortewahlberg.dk</a>
+            </p>
+            <p class="koncentrat-cta-hint koncentrat-mailvalg" role="status" hidden>
+              Åbnede din mail ikke? Prøv <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40dortewahlberg.dk&amp;su=Tilmelding%20til%20gratis%20intro%20p%C3%A5%20Zoom&amp;body=Hej%20Dorte%2C%0D%0A%0D%0AJeg%20vil%20gerne%20deltage%20i%20den%20gratis%20intro%20til%20Koncentrat%20p%C3%A5%20Zoom.%0D%0A%0D%0ADag%20(slet%20dem%2C%20der%20ikke%20passer)%3A%0D%0A-%20Tirsdag%2029.%20december%20kl.%2011.00%0D%0A-%20S%C3%B8ndag%203.%20januar%20kl.%2011.00%0D%0A-%20Torsdag%207.%20januar%20kl.%2011.00%0D%0A%0D%0ANavn%3A%0D%0A" target="_blank" rel="noopener">Gmail</a> eller
+              <a href="https://outlook.live.com/mail/0/deeplink/compose?to=info%40dortewahlberg.dk&amp;subject=Tilmelding%20til%20gratis%20intro%20p%C3%A5%20Zoom&amp;body=Hej%20Dorte%2C%0D%0A%0D%0AJeg%20vil%20gerne%20deltage%20i%20den%20gratis%20intro%20til%20Koncentrat%20p%C3%A5%20Zoom.%0D%0A%0D%0ADag%20(slet%20dem%2C%20der%20ikke%20passer)%3A%0D%0A-%20Tirsdag%2029.%20december%20kl.%2011.00%0D%0A-%20S%C3%B8ndag%203.%20januar%20kl.%2011.00%0D%0A-%20Torsdag%207.%20januar%20kl.%2011.00%0D%0A%0D%0ANavn%3A%0D%0A" target="_blank" rel="noopener">Outlook/Hotmail</a>.
             </p>
           </aside>
 
@@ -326,8 +329,11 @@
               <a class="btn btn-secondary" href="kontakt.html">Har du et spørgsmål?</a>
             </div>
             <p class="koncentrat-cta-hint">
-              Sker der ikke noget, når du klikker? Så skriv direkte til
-              <a href="mailto:info@dortewahlberg.dk">info@dortewahlberg.dk</a> fra din egen mail.
+              Eller skriv til <a href="mailto:info@dortewahlberg.dk">info@dortewahlberg.dk</a>
+            </p>
+            <p class="koncentrat-cta-hint koncentrat-mailvalg" role="status" hidden>
+              Åbnede din mail ikke? Prøv <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40dortewahlberg.dk&amp;su=Tilmelding%20til%20Koncentrat&amp;body=Hej%20Dorte%2C%0D%0A%0D%0AJeg%20vil%20gerne%20tilmelde%20mig%20Koncentrat%20(online%20forl%C3%B8b%2C%20start%2012.%20januar).%0D%0A%0D%0ANavn%3A%0D%0ATelefon%3A%0D%0A" target="_blank" rel="noopener">Gmail</a> eller
+              <a href="https://outlook.live.com/mail/0/deeplink/compose?to=info%40dortewahlberg.dk&amp;subject=Tilmelding%20til%20Koncentrat&amp;body=Hej%20Dorte%2C%0D%0A%0D%0AJeg%20vil%20gerne%20tilmelde%20mig%20Koncentrat%20(online%20forl%C3%B8b%2C%20start%2012.%20januar).%0D%0A%0D%0ANavn%3A%0D%0ATelefon%3A%0D%0A" target="_blank" rel="noopener">Outlook/Hotmail</a>.
             </p>
           </article>
         </div>
@@ -336,6 +342,15 @@
 
     <div id="site-footer-root"></div>
 
+    <script>
+      // Vis Gmail/Outlook-links, naar man har klikket paa en tilmeldingsknap (hvis intet mailprogram aabner).
+      document.querySelectorAll('.koncentrat-cta a[href^="mailto:"]').forEach(function (knap) {
+        knap.addEventListener("click", function () {
+          var valg = knap.closest(".koncentrat-cta").parentElement.querySelector(".koncentrat-mailvalg");
+          setTimeout(function () { valg.hidden = false; }, 800);
+        });
+      });
+    </script>
     <script src="script.js" defer></script>
     <script src="load-layout.js" defer></script>
   </body>
